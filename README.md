@@ -10,6 +10,8 @@ self-generated guided breathing audio and a grounding yoga routine.
 | [`pranayama_10min.mp3`](./pranayama_10min.mp3) | 10-minute guided pranayama audio with soft background music |
 | [`build_pranayama.py`](./build_pranayama.py) | Script that generates the pranayama audio (editable) |
 | [`vata_grounding_30min_routine.md`](./vata_grounding_30min_routine.md) | 30-minute Vata-grounding full-body stretch routine + video links |
+| [`vata_grounding_30min.mp4`](./vata_grounding_30min.mp4) | 30-minute guided pose-card **video** (timers, progress bar, ambient music, voice cues) |
+| [`build_vata_video.py`](./build_vata_video.py) | Script that generates the pose-card video (editable) |
 
 ---
 
@@ -51,6 +53,28 @@ wording, pacing, or breath counts (e.g. switch Nadi Shodhana to 4-7-8).
 A slow, warming, full-body stretch sequence to settle Vata energy and feel rooted.
 See [`vata_grounding_30min_routine.md`](./vata_grounding_30min_routine.md) for the full
 step-by-step practice plus two verified follow-along videos.
+
+### 🎬 Self-generated pose-card video
+
+[`vata_grounding_30min.mp4`](./vata_grounding_30min.mp4) is a 30-minute follow-along
+**video** built entirely with code in this repo (no external footage):
+
+- A calming card for **each pose** — section, pose name, instruction, and breath hint
+- A **live mm:ss countdown** timer and a bottom **progress bar** per pose
+- Soft **ambient music** bed throughout
+- Gentle **spoken announcements** at the start of each pose (gTTS)
+
+Regenerate or customise it (edit the `SEG` list for poses/timing):
+
+```bash
+pip install gTTS pydub numpy pillow
+sudo apt-get install -y ffmpeg
+python3 build_vata_video.py     # outputs vata_grounding_30min.mp4
+```
+
+> This pairs naturally with the AI text-to-video tools landscape: realistic
+> person-performing-yoga clips aren't reliably generatable yet, so a coded
+> pose-card video gives an accurate, fully controllable guided class.
 
 ---
 
