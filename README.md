@@ -8,7 +8,9 @@ self-generated guided breathing audio and a grounding yoga routine.
 | File | Description |
 |------|-------------|
 | [`pranayama_10min.mp3`](./pranayama_10min.mp3) | 10-minute guided pranayama audio with soft background music |
-| [`build_pranayama.py`](./build_pranayama.py) | Script that generates the pranayama audio (editable) |
+| [`pranayama_20min.mp3`](./pranayama_20min.mp3) | 20-minute lean practice: 5 min each Anulom Vilom, Ujjayi, Kapalbhati, Brahmari + Aum (minimal cueing) |
+| [`build_pranayama.py`](./build_pranayama.py) | Script that generates the 10-min pranayama audio (editable) |
+| [`build_pranayama_20min.py`](./build_pranayama_20min.py) | Script that generates the 20-min practice audio (editable) |
 | [`vata_grounding_30min_routine.md`](./vata_grounding_30min_routine.md) | 30-minute Vata-grounding full-body stretch routine + video links |
 | [`vata_grounding_30min.mp4`](./vata_grounding_30min.mp4) | 30-minute guided pose-card **video** (timers, progress bar, ambient music, voice cues) |
 | [`build_vata_video.py`](./build_vata_video.py) | Script that generates the pose-card video (editable) |
@@ -45,6 +47,25 @@ wording, pacing, or breath counts (e.g. switch Nadi Shodhana to 4-7-8).
 
 > Tip: for a more natural neural voice you can swap gTTS for
 > [`edge-tts`](https://pypi.org/project/edge-tts/) (e.g. voice `en-IN-NeerjaNeural`).
+
+---
+
+## 🪷 20-Minute Lean Practice
+
+[`pranayama_20min.mp3`](./pranayama_20min.mp3) — a minimal-talking session that drops the
+long intros/outros and just gives you the practice with brief cues and lots of breathing
+space over the ambient bed. Four equal 5-minute blocks:
+
+1. **Anulom Vilom** (alternate nostril) — 5 min
+2. **Ujjayi** (ocean breath) — 5 min
+3. **Kapalbhati** (skull-shining) — 5 min, three rounds
+4. **Brahmari + Aum chanting** — 5 min
+
+Regenerate or customise (edit the section cues / `SECT` duration):
+
+```bash
+python3 build_pranayama_20min.py   # outputs pranayama_20min.mp3
+```
 
 ---
 
